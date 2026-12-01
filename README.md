@@ -1,37 +1,67 @@
-# CodeAlpha Calculator
+# CodeAlpha Calculator – Task 2
 
-A responsive browser-based calculator built with HTML, CSS, and JavaScript.
+A premium, responsive calculator with a futuristic gaming-inspired interface, developed using HTML, CSS, and JavaScript as part of the CodeAlpha Frontend Development Internship.
 
 ## Features
 
-- Addition, subtraction, multiplication, division, and modulo operations
-- Decimal-number support
-- Clear and delete controls
+- Addition, subtraction, multiplication and division
+- Modulo operation
+- Decimal number support
+- Clear and Delete functionality
 - Keyboard input support
-- Division-by-zero error handling
-- Responsive dark interface
+- Error handling for division by zero
+- Gaming-inspired wallpaper background
+- Multi-colour neon buttons
+- Responsive glassmorphism interface
 
-## Run the Project
+## Technologies Used
 
-Open `index.html` directly in a browser, or use VS Code Live Server:
+- HTML5
+- CSS3
+- JavaScript
 
-1. Open the project folder in VS Code.
-2. Right-click `index.html`.
-3. Select **Open with Live Server**.
+## Project Structure
+
+```text
+CodeAlpha_Calculator/
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── .gitignore
+```
+
+## How to Run
+
+1. Clone this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+Alternatively, use the VS Code Live Server extension.
 
 ## Keyboard Controls
 
 | Key | Action |
-| --- | --- |
-| `0-9` | Enter numbers |
-| `+`, `-`, `*`, `/`, `%` | Choose an operation |
-| `.` | Enter a decimal point |
-| `Enter` or `=` | Calculate |
-| `Backspace` | Delete the last digit |
-| `Escape` | Clear the calculator |
+|---|---|
+| 0–9 | Enter numbers |
+| + - * / | Arithmetic operations |
+| % | Modulo |
+| Enter | Calculate |
+| Backspace | Delete |
+| Escape | Clear |
 
-## Project Files
+## Internship
 
-- `index.html` - Calculator markup
-- `style.css` - Layout and visual styles
-- `script.js` - Calculator behavior and keyboard controls
+**CodeAlpha – Frontend Development Internship**
+
+**Task 2: Calculator**
+
+## Author
+
+**Sanjay S**
+
+GitHub: https://github.com/san-jay770
+
+## License
+
+This project was developed for educational and internship purposes.
